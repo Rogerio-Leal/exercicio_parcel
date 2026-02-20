@@ -1,0 +1,61 @@
+@use 'variables';
+
+.content {
+    padding: 80px 0;
+
+    &--about {
+        background-image: linear-gradient(variables.$red1, variables.$background1);
+    }
+
+    &--birthday {
+        background-image: linear-gradient(variables.$background2, variables.$red2);
+    }
+
+    &--curiosities {
+        background-image: linear-gradient(variables.$red3, variables.$red1);
+    }
+
+    &--image-left {
+        .container {
+            flex-direction: row-reverse;
+        }
+    }
+
+    .container {
+        display: flex;
+        gap: 40px;
+    }
+
+    &__image {
+        max-width: 380px;
+    }
+
+    &__details {
+
+        &__title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        &__text {
+            line-height: 22px;
+        }
+    }
+
+    @media (max-width: 640px) {
+
+        .container {
+            display: block;
+        }
+
+        &__image {
+            width: 100%;
+        }
+
+        &__details {
+            margin-right: 0;
+            margin-bottom: 16px;
+        }
+    }
+}
